@@ -7,13 +7,15 @@ import * as L from "leaflet";
     templateUrl: 'tab1.page.html',
     styleUrls: ['tab1.page.scss'],
     changeDetection: ChangeDetectionStrategy.Eager,
-    standalone: false
 })
 export class Tab1Page {
 
   map!: L.Map
 
-  constructor() {}
+  constructor() {
+
+    console.info('i am loadted Tabs1Page')
+  }
 
   ngOnInit() {
     this.map = L.map('map', {
